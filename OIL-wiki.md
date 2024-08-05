@@ -1,5 +1,6 @@
-# Welcome to the OIL programming language wiki!
+# OIL
 
+Welcome to the wiki
 
 ## PRINT
 
