@@ -12,4 +12,6 @@ The wiki is work in progress, same for the language. Yet there are some function
 
 ## OliveOS wiki
 
-The OliveOS is also not done, the wiki will be done in the late future.
+> The OliveOS is also not done, the wiki will be done in the late future.
+
+- `PRINT` [docs](https://github.com/JustN00ne/OliveOS/wiki/OIL-wiki#print)
