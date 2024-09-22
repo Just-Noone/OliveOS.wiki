@@ -40,7 +40,7 @@ The command is as simple as it sounds, it waits before executing the next line, 
 ```Python
 print("Hello, world!")
 
-wait(1)
+wait (1)
 
 print("i waited 1 second!")
 ```
