@@ -26,11 +26,11 @@ Variables are a essential part in most programming languages, thats why we also 
 
 ### Creating variables
 
-You need to create variables in order to do the rest. The syntax is ```var.new.[name] = [value]```. This an be done infinitely, It can be used in functions like print, which was mentioned before in the print chapter.
+You need to create variables in order to do the rest. The syntax is ```var.new ("Variable name") = [value]```. This an be done infinitely, It can be used in functions like print, which was mentioned before in the print chapter.
 
 ### Deleting variables
 
-Its as simple as it sounds, the syntax is ```variable.delete.[Variable name]```, thats all, it´s just all. It just deletes the variable (duh)
+Its as simple as it sounds, the syntax is ```variable.delete ("Variable name")```, that's all, it´s just all. It just deletes the variable (duh)
 
 ## Wait
 
@@ -38,23 +38,22 @@ The command is as simple as it sounds, it waits before executing the next line, 
 
 
 ```Python
-print("Hello, world!")
+print ("Hello, world!")
 
 wait (1)
 
-print("i waited 1 second!")
+print ("i waited 1 second!")
 ```
 > [!NOTE]
 > Note: The command does not support numbers smaller than 0.001s
 
-The output of the wait command is: 
+***
 
-```[⌛TIMER]: Program is sleeping for `1` seconds. LINE: 5 ```
 
 ## Ping
 
 ### What is ping?
 Ping is a command that calculates how long it took to execute the scripts **BEFORE** the line the script is in, The output will be: 
 
-```[🏓PING]: Executed after [Time]s LINE: [Line]```
+```All code before line [LINE] was executed in [time]s```
 
