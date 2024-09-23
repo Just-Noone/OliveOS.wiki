@@ -22,7 +22,7 @@ The print variables is still easy but more advanced because you can do far more 
 
 ### About variables
 
-Variables are a essential part in most programming languages, thats why we also included them. They are also very basic and easy to learn with our syntax. They can define scores, tags and even UI. 
+Variables are a essential part in most programming languages, that's why we also included them. They are also very basic and easy to learn with our syntax. They can define scores, tags and even UI. 
 
 ### Creating variables
 
@@ -31,6 +31,10 @@ You need to create variables in order to do the rest. The syntax is ```var.new (
 ### Deleting variables
 
 Its as simple as it sounds, the syntax is ```variable.delete ("Variable name")```, that's all, it´s just all. It just deletes the variable (duh)
+
+### Editing variables
+
+This is basically ```var.new ("Variable name") = [value]``` but instead of ``.new`` its ``.edit``. It works the same as var.new, It only checks if the variable exists already, if not it cannot run.
 
 ## Wait
 
